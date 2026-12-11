@@ -2,9 +2,9 @@
    1. SYSTEM VARIABLES & BASE STYLES
    ========================================================================== */
 :root {
-  --retro-red: #f57c00;
+  --retro-red: #ec2227;
   --retro-red-dark: #b81d1d;
-  --retro-yellow: #FEF3E2;
+  --retro-yellow: #fee2e2;
   --retro-bg: #fff;
   --retro-card-bg: #fff;
   --retro-border: #1f1f1f;
@@ -586,13 +586,13 @@ aside.sidebar-column {
   top: 12px;
   right: 12px;
   background-color: rgba(203, 144, 91, 0.77);
-  color: #FEF3E2;
+  color: #fee2e2;
   font-family: var(--font-main);
   font-size: 11px;
   font-weight: 800;
   padding: 3px 10px;
   border-radius: 12px;
-  border: 1px solid #FEF3E2;
+  border: 1px solid #fee2e2;
   box-shadow: 0 2px 6px rgba(0,0,0,0.2);
   z-index: 5;
   pointer-events: none;
@@ -940,7 +940,7 @@ aside.sidebar-column {
   height: 78px;
   border-radius: 50%;
   padding: 3px;
-  background: linear-gradient(135deg, #f57c00 0, #d92b2b 100%);
+  background: linear-gradient(135deg, #ec2227 0, #d92b2b 100%);
   margin-bottom: 12px;
   box-sizing: border-box;
   transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
