@@ -25,7 +25,7 @@
 }
 
 html {
-  background-color: #fffdf5;
+  background-color: #fff5f5;
   scroll-behavior: smooth;
   touch-action: manipulation;
   -webkit-text-size-adjust: 100%;
@@ -179,7 +179,7 @@ img[src=""] {
 .gnews-icon-btn svg {
   width: 18px;
   height: 18px;
-  fill: currentColor;
+  fill: #ec2227;
 }
 
 .gnews-avatar-btn {
